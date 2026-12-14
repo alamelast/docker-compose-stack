@@ -1,0 +1,40 @@
+# Control de versiones
+.git
+.gitignore
+.gitattributes
+
+# Entornos virtuales y dependencias locales
+.venv
+venv/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Archivos de Docker y despliegue
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# Secretos, configuración local y logs
+.env
+.env.*
+*.log
+*.sqlite3
+
+# Documentación y metadatos de IDE
+README.md
+LICENSE
+.vscode/
+.idea/
+.DS_Store
